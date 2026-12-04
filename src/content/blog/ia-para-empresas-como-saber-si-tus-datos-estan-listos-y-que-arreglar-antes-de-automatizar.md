@@ -4,7 +4,7 @@ description: "Lee en el blog de OrquestiaLab: IA para empresas: cómo saber si t
 pubDate: 2026-12-03
 image: "/images/blog/ia-para-empresas-como-saber-si-tus-datos-estan-listos-y-que-arreglar-antes-de-automatizar-1.webp"
 imageAlt: "IA para empresas: datos dispersos que se convierten en una fuente de información clara"
-cajaWord: "automatizar)"
+cajaWord: "automatizar"
 ---
 ![IA para empresas: datos dispersos que se convierten en una fuente de información clara](/images/blog/ia-para-empresas-como-saber-si-tus-datos-estan-listos-y-que-arreglar-antes-de-automatizar-1.webp)
 
