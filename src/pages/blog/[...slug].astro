@@ -16,9 +16,17 @@ const { Content } = await render(post);
 function escapeHtml(s: string) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
+// cajaWord viene de un bot externo (heurística sobre el título) y puede traer caracteres con
+// significado especial en una regex (paréntesis, signos de interrogación, etc.) — sin escapar,
+// uno de esos rompía `new RegExp(...)` y tumbaba el build entero del sitio (confirmado en vivo
+// el 2026-12-03 con el post "IA para empresas...": cajaWord "automatizar)" produjo
+// "Invalid regular expression: /(automatizar))/i: Unmatched ')'").
+function escapeRegExp(s: string) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
 const safeTitle = escapeHtml(post.data.title);
 const titleHtml = post.data.cajaWord
-  ? safeTitle.replace(new RegExp(`(${post.data.cajaWord})`, 'i'), '<span class="caja">$1</span>')
+  ? safeTitle.replace(new RegExp(`(${escapeRegExp(post.data.cajaWord)})`, 'i'), '<span class="caja">$1</span>')
   : safeTitle;
 ---
 <Layout
