@@ -13,10 +13,10 @@ const pasos = [
   path="/contacto"
 >
   <section class="seccion-papel">
-    <div class="contenedor" style="display:grid; gap:40px; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); align-items:start;">
+    <div class="contenedor" style="display:grid; gap:40px; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); align-items:start;">
       <div>
         <p class="cuerpo texto-suave">Contacto</p>
-        <h1 class="titulo-1" style="margin-top:8px;">Hablemos de cómo trabaja <span class="caja" style="white-space:nowrap;">tu negocio</span>.</h1>
+        <h1 class="titulo-1" style="margin-top:8px;">Hablemos de cómo trabaja <span class="caja">tu negocio</span>.</h1>
         <p class="cuerpo-grande texto-suave" style="margin-top:16px;">Cuéntanos qué está pasando hoy en tu operación. Te responderemos para encontrar juntos un punto de partida claro.</p>
         <div style="margin-top:32px;">
           <p class="cuerpo texto-suave">También puedes escribirnos</p>
@@ -33,7 +33,7 @@ const pasos = [
           <span aria-hidden="true" style="font-size:22px; color:var(--oliva-700);">↗</span>
         </div>
 
-        <div style="display:grid; gap:20px; margin-top:32px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+        <div style="display:grid; gap:20px; margin-top:32px; grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));">
           <label class="campo" for="name">Nombre completo
             <input id="name" name="name" type="text" autocomplete="name" required placeholder="Tu nombre" />
           </label>
@@ -67,7 +67,7 @@ const pasos = [
           </label>
           <fieldset style="grid-column:1/-1; border:0; padding:0; margin:0;">
             <legend class="campo" style="margin-bottom:8px;">Presupuesto estimado</legend>
-            <div class="grupo-radio" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); display:grid;">
+            <div class="grupo-radio" style="grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr)); display:grid;">
               <label class="opcion"><input type="radio" name="budget" value="Menos de $50K MXN" required /> Menos de $50K MXN</label>
               <label class="opcion"><input type="radio" name="budget" value="$50K - $150K MXN" /> $50K - $150K MXN</label>
               <label class="opcion"><input type="radio" name="budget" value="$150K - $500K MXN" /> $150K - $500K MXN</label>
@@ -88,7 +88,7 @@ const pasos = [
   </section>
 
   <section class="seccion-blanca">
-    <div class="contenedor" style="display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+    <div class="contenedor" style="display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));">
       {pasos.map((p) => (
         <div class="tarjeta" style={p.destacado ? 'background:var(--lima-500); color:var(--tinta-900); border:0;' : ''}>
           <p class="cuerpo" style="font-weight:600;">{p.num}</p>

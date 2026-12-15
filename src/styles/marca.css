@@ -59,6 +59,13 @@
 .cuerpo-grande { font: 400 18px/1.55 var(--font-sans); }
 .cuerpo        { font: 400 16px/1.55 var(--font-sans); }
 
+@media (max-width: 480px) {
+  .marca-numero { font-size: 40px; }
+  .display  { font-size: 38px; }
+  .titulo-1 { font-size: 30px; }
+  .titulo-2 { font-size: 24px; }
+}
+
 /* La caja: la palabra clave del titular va dentro (una sola por titular) */
 .caja {
   display: inline-block;
