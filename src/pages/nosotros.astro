@@ -2,7 +2,6 @@
 import Layout from '../layouts/Layout.astro';
 
 const equipo = [
-  { foto: '/images/equipo/equipo-ruth.webp', nombre: 'Ruth Aguilar', rol: 'Co-founder', bio: 'Ayuda a traducir la operación diaria en procesos más claros y experiencias más simples.' },
   { foto: '/images/equipo/equipo-hector.webp', nombre: 'Hector Cepeda', rol: 'Co-founder', bio: 'Conecta la visión de negocio con productos digitales que pueden crecer con cada empresa.' },
   { foto: '/images/equipo/equipo-gandalf.webp', nombre: 'Gandalf', rol: 'CMO', bio: 'Marketing, marca, crecimiento y posicionamiento.' },
 ];
@@ -41,7 +40,7 @@ const equipo = [
     <div class="contenedor">
       <p class="cuerpo texto-suave">El equipo</p>
       <h2 class="titulo-1" style="margin-top:8px;">Negocio, diseño y <span class="caja">tecnología</span>.</h2>
-      <p class="cuerpo-grande texto-suave" style="margin-top:12px;">Tres perspectivas que trabajan juntas para que la solución final sea útil de verdad.</p>
+      <p class="cuerpo-grande texto-suave" style="margin-top:12px;">Dos perspectivas que trabajan juntas para que la solución final sea útil de verdad.</p>
       <div style="display:grid; gap:20px; margin-top:40px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
         {equipo.map((p) => (
           <article class="tarjeta">

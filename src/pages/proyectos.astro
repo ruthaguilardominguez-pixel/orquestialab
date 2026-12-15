@@ -2,10 +2,45 @@
 import Layout from '../layouts/Layout.astro';
 
 const proyectos = [
-  { num: '01', titulo: 'Orquestia Dashboards', texto: 'Plataforma donde varias empresas conectan sus datos para visualizarlos mejor. Dashboards para clínica médica, restaurantes, despachos de arquitectura e investigación de mercados.' },
-  { num: '02', titulo: 'Orquestia Golf', texto: 'App a la medida para apuestas de golf.' },
-  { num: '03', titulo: 'Cimiento', texto: 'SaaS de gestión de obra arquitectónica.', href: 'https://cimiento.build' },
-  { num: '04', titulo: 'Orquestia CX', texto: 'Enfocada en la recopilación de información de negocios de diferentes ámbitos.' },
+  {
+    num: '01',
+    titulo: 'Cimiento',
+    cliente: 'AVM · Arquitectura y Construcción',
+    reto: 'El arquitecto Erick necesitaba dejar PlanRadar. Ninguna plataforma del mercado cubría todo lo que su obra requería, y las cotizaciones de software a medida eran altísimas y exigían un programador de planta.',
+    construimos: 'Cimiento, un SaaS de gestión de obra: obras, incidencias y reportes desde campo, minutas firmadas, finanzas por obra y un bot de WhatsApp que registra gastos e ingresos. App para iPhone y Android para el equipo en obra, y administración desde la web.',
+    resultado: 'Hoy AVM opera su despacho en Cimiento, de la oficina a la obra, y la plataforma se comercializa como SaaS para otros despachos y constructoras.',
+    links: [
+      { label: 'Conoce Cimiento', href: 'https://www.cimiento.build/' },
+      { label: 'Entrar a la app', href: 'https://app.cimiento.build/' },
+    ],
+  },
+  {
+    num: '02',
+    titulo: 'Concilia',
+    cliente: 'Nuestros restaurantes',
+    reto: 'En nuestros propios restaurantes, la operación diaria se comía horas: cierres contables a mano, compras sin control, reportes dispersos y recetas sin costear.',
+    construimos: 'Concilia, que automatiza el cierre contable, las compras y la lista de compras, los reportes de limpieza y producción, el costeo de recetas y los inventarios, conectado al punto de venta.',
+    resultado: 'El punto de venta que usábamos, uno de los más conocidos en México y Latinoamérica, tomó nuestro dashboard como punto de partida para sus mejoras en inventarios. Hoy Concilia se comercializa en México y Colombia.',
+    links: [{ label: 'Conoce Concilia', href: 'https://concilia.orquestialab.com/' }],
+  },
+  {
+    num: '03',
+    titulo: 'Orquestia CRM',
+    cliente: 'Operación de dos SaaS de suscripción',
+    reto: 'Los CRMs del mercado siguen cada lead a la perfección, pero no administran el producto. La necesidad era doble: una vista 360 de cada cuenta y el control de dos SaaS de suscripción desde un solo lugar.',
+    construimos: 'Un CRM donde se entra a una cuenta, se ve su historial, se activa o desactiva y se revisan sus pagos y facturas, todo sincronizado automáticamente con ambos softwares. Incluye el embudo de propuestas y el tablero de tareas del equipo.',
+    resultado: 'Un solo sistema para vender, cobrar y administrar las suscripciones, sin brincar entre plataformas.',
+    links: [{ label: 'Conoce Orquestia CRM', href: 'https://crm.orquestialab.com/' }],
+  },
+  {
+    num: '04',
+    titulo: 'Orquestia CX + Admin web',
+    cliente: 'Ostara · Clínica de fertilidad',
+    reto: 'Ostara quería escuchar a sus pacientes y convertir lo que oía en mejoras visibles en su sitio, sin entrar a cinco herramientas distintas.',
+    construimos: 'Su sitio web y un solo acceso donde ve las visitas y el SEO de su página, revisa los contactos registrados, aprueba y publica reseñas en su web, consulta sus finanzas al día alimentadas por un bot de WhatsApp y analiza todas las respuestas de su encuesta de CX.',
+    resultado: 'Todo en un solo sistema, con un solo inicio de sesión.',
+    links: [],
+  },
 ];
 ---
 <Layout
@@ -19,20 +54,39 @@ const proyectos = [
       <h1 class="titulo-1" style="margin-top:8px; max-width:640px;">Sistemas que hacen que el trabajo <span class="caja">avance</span>.</h1>
       <p class="cuerpo-grande texto-suave" style="margin-top:16px; max-width:600px;">Cada plataforma nace de una operación específica. El objetivo siempre es el mismo: quitar ruido y devolver claridad.</p>
 
-      <div style="display:grid; gap:20px; margin-top:48px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
-        {proyectos.map((p) => {
-          const Tag = p.href ? 'a' : 'article';
-          return (
-            <Tag class="tarjeta" href={p.href} target={p.href ? '_blank' : undefined} rel={p.href ? 'noopener noreferrer' : undefined}>
-              <div style="display:flex; justify-content:space-between;">
+      <div style="display:grid; gap:24px; margin-top:48px;">
+        {proyectos.map((p) => (
+          <article class="tarjeta">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap;">
+              <div>
                 <span class="marca-etiqueta texto-suave">{p.num}</span>
-                <span aria-hidden="true">↗</span>
+                <h2 class="titulo-2" style="margin-top:8px;">{p.titulo}</h2>
+                <p class="marca-etiqueta texto-suave" style="margin-top:6px;">{p.cliente}</p>
               </div>
-              <h2 class="titulo-3" style="margin-top:12px;">{p.titulo}</h2>
-              <p class="cuerpo texto-suave" style="margin-top:8px;">{p.texto}</p>
-            </Tag>
-          );
-        })}
+            </div>
+            <div style="display:grid; gap:20px; margin-top:24px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+              <div>
+                <p class="marca-etiqueta texto-suave">Reto</p>
+                <p class="cuerpo texto-suave" style="margin-top:8px;">{p.reto}</p>
+              </div>
+              <div>
+                <p class="marca-etiqueta texto-suave">Lo que construimos</p>
+                <p class="cuerpo texto-suave" style="margin-top:8px;">{p.construimos}</p>
+              </div>
+              <div>
+                <p class="marca-etiqueta texto-suave">Resultado</p>
+                <p class="cuerpo texto-suave" style="margin-top:8px;">{p.resultado}</p>
+              </div>
+            </div>
+            {p.links.length > 0 && (
+              <div style="display:flex; flex-wrap:wrap; gap:16px; margin-top:20px;">
+                {p.links.map((l) => (
+                  <a class="enlace enlace-flecha" href={l.href} target="_blank" rel="noopener noreferrer">{l.label} <span aria-hidden="true">→</span></a>
+                ))}
+              </div>
+            )}
+          </article>
+        ))}
       </div>
     </div>
   </section>
