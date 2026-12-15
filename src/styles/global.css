@@ -57,7 +57,8 @@ section { padding: var(--esp-6) 0; }
 .panel { border-radius: var(--radio-grande); }
 
 /* Chips / etiquetas de píldora */
-.chip { display: inline-flex; align-items: center; border-radius: var(--radio-pildora); padding: 6px 14px; font-size: 13px; font-weight: 500; background: var(--lima-100); color: var(--oliva-700); }
+.chip { display: inline-flex; align-items: center; flex-wrap: wrap; row-gap: 2px; max-width: 100%; border-radius: var(--radio-pildora); padding: 6px 14px; font-size: 13px; font-weight: 500; background: var(--lima-100); color: var(--oliva-700); }
+.chip .marca-etiqueta { letter-spacing: .08em; }
 
 /* Listas con marcador + / — */
 .lista-marcada { display: grid; gap: var(--esp-2); list-style: none; }
@@ -72,9 +73,15 @@ section { padding: var(--esp-6) 0; }
   .rejilla-empresas { grid-template-columns: 1fr !important; }
 }
 
+/* Tarjetas de pasos del proceso: número + título + texto en fila en desktop, apiladas en móvil */
+@media (max-width: 640px) {
+  .pasos-fila { grid-template-columns: 1fr !important; }
+}
+
 /* Formulario de contacto */
 .campo { display: grid; gap: var(--esp-1); font-size: 14px; color: var(--texto-suave); }
 .campo input, .campo select, .campo textarea {
+  width: 100%; min-width: 0;
   font: 400 16px/1.4 var(--font-sans); color: var(--texto); background: var(--papel-puro);
   border: 1px solid var(--linea); border-radius: var(--radio-chico); padding: 12px 14px; outline: none;
 }
