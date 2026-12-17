@@ -141,4 +141,4 @@ Describe qué riesgo se redujo, qué control lo previene y cómo verificarás qu
 
 Una medición defendible comienza cuando defines el proceso y registras cómo funciona antes del cambio. Después, puedes distinguir el coste evitado de la capacidad liberada, sumar el coste completo y revisar cuánto tarda en recuperarse la inversión.
 
-Si quieres ordenar ese análisis, conoce nuestras [soluciones](https://orquestialab.com/soluciones), revisa [cómo trabajamos](https://orquestialab.com/proceso) o [conversemos sobre tu operación](https://orquestialab.com/contacto).
+Si quieres ordenar ese análisis, conoce nuestra [automatización de procesos](https://orquestialab.com/automatizacion-de-procesos), revisa [cómo trabajamos](https://orquestialab.com/proceso) o [conversemos sobre tu operación](https://orquestialab.com/contacto).
