@@ -101,7 +101,7 @@ No necesariamente. Empezar con una versión enfocada puede ayudarte a validar el
 
 Esto no significa construir con prisa ni dejar de lado aspectos importantes. Significa acordar qué debe resolver la primera etapa y cómo sabrás si funciona. Después, puedes ajustar y añadir módulos con base en el uso real.
 
-En OrquestiaLab, el punto de partida es entender cómo opera tu negocio. Después se priorizan los procesos, se diseña la solución y se conectan la información y las herramientas necesarias. Puedes conocer nuestro [proceso de trabajo](https://orquestialab.com/proceso) y las opciones de [software a medida, dashboards y automatización](https://orquestialab.com/soluciones).
+En OrquestiaLab, el punto de partida es entender cómo opera tu negocio. Después se priorizan los procesos, se diseña la solución y se conectan la información y las herramientas necesarias. Puedes conocer nuestro [proceso de trabajo](https://orquestialab.com/proceso) y las opciones de [software a medida, dashboards y automatización](https://orquestialab.com/software-a-medida).
 
 **Una primera etapa bien delimitada te da claridad antes de comprometerte con un sistema más amplio.**
 

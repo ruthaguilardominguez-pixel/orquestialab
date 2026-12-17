@@ -144,6 +144,6 @@ Antes de firmar, vuelve a tu lista inicial. Compara cada opción frente a tus ta
 
 Pide que los acuerdos importantes queden claros en la propuesta o el contrato. Si algo fue decisivo para tu elección, como una función, un plazo de soporte o una forma de exportar información, confirma sus condiciones por escrito.
 
-Elegir bien no significa encontrar una herramienta perfecta. Significa entender qué problema resuelve, qué compromisos implica y cómo la usará tu equipo. Si quieres revisar alternativas según las necesidades de tu operación, conoce nuestras [soluciones](https://orquestialab.com/soluciones) y [proceso de trabajo](https://orquestialab.com/proceso).
+Elegir bien no significa encontrar una herramienta perfecta. Significa entender qué problema resuelve, qué compromisos implica y cómo la usará tu equipo. Si quieres revisar alternativas según las necesidades de tu operación, conoce nuestras [soluciones](https://orquestialab.com/software-a-medida) y [proceso de trabajo](https://orquestialab.com/proceso).
 
 **El siguiente paso puede ser una conversación sobre tu caso.** [Hablemos de tu negocio](https://orquestialab.com/contacto).

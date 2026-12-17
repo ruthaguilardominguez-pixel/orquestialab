@@ -134,7 +134,7 @@ Tu equipo no necesita construir la solución, pero sí participar en las definic
 
 En OrquestiaLab empezamos por analizar cómo trabaja tu negocio. Después diseñamos un proceso que tu equipo pueda hacer suyo, conectamos las fuentes necesarias y automatizamos tareas repetitivas. El alcance se define desde la operación, no desde una herramienta aislada.
 
-Puedes conocer [nuestro proceso](https://orquestialab.com/proceso), revisar las [soluciones de OrquestiaLab](https://orquestialab.com/soluciones) o [conversar con el equipo](https://orquestialab.com/contacto) sobre el punto donde hoy se dispersa la información.
+Puedes conocer [nuestro proceso](https://orquestialab.com/proceso), revisar las [soluciones de OrquestiaLab](https://orquestialab.com/dashboards) o [conversar con el equipo](https://orquestialab.com/contacto) sobre el punto donde hoy se dispersa la información.
 
 **Empieza por una decisión que quieras mejorar. Lo demás se puede ordenar paso a paso.**
 

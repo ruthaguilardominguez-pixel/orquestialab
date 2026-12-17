@@ -135,4 +135,4 @@ Una ficha completa, un registro breve por caso y recordatorios bien definidos pu
 
 El principio es sencillo: **una postventa sin ficha de entrega no es un servicio, es empezar de cero cada vez**.
 
-Si quieres revisar cómo ordenar esta parte de tu operación, conoce nuestras [soluciones](https://orquestialab.com/soluciones) y nuestro [proceso de trabajo](https://orquestialab.com/proceso). También puedes [conversar con el equipo](https://orquestialab.com/contacto) sobre el punto de partida adecuado para tu negocio.
+Si quieres revisar cómo ordenar esta parte de tu operación, conoce nuestras [soluciones](https://orquestialab.com/automatizacion-de-procesos) y nuestro [proceso de trabajo](https://orquestialab.com/proceso). También puedes [conversar con el equipo](https://orquestialab.com/contacto) sobre el punto de partida adecuado para tu negocio.

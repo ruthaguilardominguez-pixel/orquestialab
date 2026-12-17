@@ -100,7 +100,7 @@ Software estándar y software a medida no son las únicas opciones excluyentes. 
 
 Por ejemplo, podrías conservar tus sistemas actuales para tareas estándar y sumar un módulo propio para gestionar una regla operativa particular. El alcance depende de cómo trabaja tu equipo y de qué limitación necesitas resolver.
 
-En OrquestiaLab, el proceso empieza por entender cómo opera tu negocio. Después se analizan los flujos, se define qué conviene conectar o personalizar y se diseña una solución acorde con tus necesidades. Puedes conocer más sobre nuestro enfoque en [soluciones de software y operación](https://orquestialab.com/soluciones) y sobre [cómo trabajamos](https://orquestialab.com/proceso).
+En OrquestiaLab, el proceso empieza por entender cómo opera tu negocio. Después se analizan los flujos, se define qué conviene conectar o personalizar y se diseña una solución acorde con tus necesidades. Puedes conocer más sobre nuestro enfoque en [soluciones de software y operación](https://orquestialab.com/software-a-medida) y sobre [cómo trabajamos](https://orquestialab.com/proceso).
 
 ![Tableta con un módulo de gestión personalizado conectado a componentes de software en modo oscuro](/images/blog/senales-de-que-tu-empresa-ya-necesita-un-software-de-gestion-a-medida-4.webp)
 

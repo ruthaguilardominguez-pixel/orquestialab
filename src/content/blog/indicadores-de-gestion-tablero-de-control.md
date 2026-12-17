@@ -96,7 +96,7 @@ Un tablero vivo no es necesariamente uno que cambia a cada momento. Es uno que f
 
 Si los reportes siguen requiriendo mucho trabajo manual, revisa qué parte del proceso puede simplificarse antes de automatizarlo. Conectar fuentes no resolverá por sí solo una definición confusa o una revisión que nadie tiene a cargo.
 
-En OrquestiaLab, el diseño de dashboards parte de comprender la operación y definir qué indicadores necesita el negocio. Puedes conocer las opciones de [dashboards y automatización](https://orquestialab.com/soluciones) y el [proceso de trabajo](https://orquestialab.com/proceso).
+En OrquestiaLab, el diseño de dashboards parte de comprender la operación y definir qué indicadores necesita el negocio. Puedes conocer las opciones de [dashboards y automatización](https://orquestialab.com/dashboards) y el [proceso de trabajo](https://orquestialab.com/proceso).
 
 **Empieza con una prioridad y construye desde lo que tu equipo realmente necesita usar.**
 

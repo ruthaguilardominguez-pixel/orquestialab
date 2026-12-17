@@ -101,7 +101,7 @@ También debe mostrar la fecha de actualización y distinguir una variación imp
 
 Empieza con un alcance que puedas revisar. Comprueba si las personas consultan el tablero, si los datos coinciden con las fuentes y si la información ayuda a tomar las acciones previstas. Después, decide qué ajustar y qué caso abordar a continuación.
 
-En OrquestiaLab, el trabajo de [dashboards y automatización](https://orquestialab.com/soluciones) parte de tus indicadores y de las fuentes que los generan. El [proceso de trabajo](https://orquestialab.com/proceso) empieza por analizar cómo se mueve la información y continúa con el diseño de una solución conectada a tu operación.
+En OrquestiaLab, el trabajo de [dashboards y automatización](https://orquestialab.com/dashboards) parte de tus indicadores y de las fuentes que los generan. El [proceso de trabajo](https://orquestialab.com/proceso) empieza por analizar cómo se mueve la información y continúa con el diseño de una solución conectada a tu operación.
 
 **Un tablero aporta valor cuando hace más clara la siguiente decisión.**
 

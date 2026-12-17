@@ -1,0 +1,78 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const incluye = [
+  'Conexión con WhatsApp Business API, el número oficial de tu empresa',
+  'El bot consulta tus datos reales antes de contestar',
+  'Registro automático de la conversación en tu sistema',
+  'Traspaso a una persona cuando hace falta criterio',
+  'Sin perder el contexto de pedidos, pagos o finanzas',
+];
+
+const casos = [
+  {
+    titulo: 'Cimiento',
+    cliente: 'AVM · Arquitectura y Construcción',
+    texto: 'La app de gestión de obra de AVM incluye un bot de WhatsApp que registra los gastos e ingresos de cada obra: el equipo escribe el gasto por chat y queda clasificado y registrado, sin tener que abrir ninguna app.',
+    href: 'https://www.cimiento.build/',
+    label: 'Conoce Cimiento',
+  },
+  {
+    titulo: 'Orquestia CX',
+    cliente: 'Ostara · Clínica de fertilidad',
+    texto: 'Ostara consulta sus finanzas al día alimentadas por un bot de WhatsApp, dentro del mismo acceso donde revisa sus visitas, su SEO y las respuestas de su encuesta de experiencia.',
+    href: '',
+    label: '',
+  },
+];
+---
+<Layout
+  title="Bots de WhatsApp | OrquestiaLab"
+  description="Conectamos tu WhatsApp Business a tus datos reales: registro automático, respuestas con contexto y traspaso a una persona cuando hace falta criterio. Diagnóstico sin costo."
+  path="/bots-de-whatsapp"
+>
+  <section class="seccion-papel">
+    <div class="contenedor">
+      <p class="marca-etiqueta texto-suave">WhatsApp Business API</p>
+      <h1 class="titulo-1" style="margin-top:8px; max-width:680px;">Bots de <span class="caja">WhatsApp</span> que no pierden el contexto de tu operación.</h1>
+      <p class="cuerpo-grande texto-suave" style="margin-top:16px; max-width:620px;">WhatsApp Business API es la forma en que tu número de WhatsApp se conecta a un sistema, no solo a un teléfono. En vez de que alguien conteste cada mensaje a mano, el bot puede leer la conversación, consultar tus pedidos, tu inventario o tus finanzas, y responder o registrar la información automáticamente.</p>
+      <a href="/contacto" class="btn-principal enlace-flecha" style="margin-top:32px;">Diagnóstico sin costo <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="seccion-blanca">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Qué incluye</p>
+      <h2 class="titulo-2" style="margin-top:8px;">Un bot conectado <span class="caja">a tus datos</span>.</h2>
+      <ul class="lista-marcada" style="margin-top:24px; max-width:560px;">
+        {incluye.map((it) => <li><span class="marcador">+</span><span class="cuerpo">{it}</span></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion-papel">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Casos reales</p>
+      <h2 class="titulo-2" style="margin-top:8px; max-width:560px;">Chats que <span class="caja">registran y avisan</span>.</h2>
+      <div style="display:grid; gap:20px; margin-top:32px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        {casos.map((c) => (
+          <article class="tarjeta">
+            <h3 class="titulo-3">{c.titulo}</h3>
+            <p class="marca-etiqueta texto-suave" style="margin-top:6px;">{c.cliente}</p>
+            <p class="cuerpo texto-suave" style="margin-top:12px;">{c.texto}</p>
+            {c.href && <a class="enlace enlace-flecha" style="margin-top:16px; display:inline-flex;" href={c.href} target="_blank" rel="noopener noreferrer">{c.label} <span aria-hidden="true">→</span></a>}
+          </article>
+        ))}
+      </div>
+      <a href="/proyectos" class="enlace enlace-flecha" style="margin-top:24px; display:inline-flex;">Ver todos los proyectos <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="seccion-lima sobre-lima">
+    <div class="contenedor" style="text-align:center;">
+      <h2 class="titulo-1">¿Tu equipo responde WhatsApp <span class="caja">a mano</span>?</h2>
+      <p class="cuerpo-grande" style="margin-top:16px; max-width:480px; margin-inline:auto;">En un diagnóstico sin costo revisamos qué conversaciones conviene conectar primero.</p>
+      <a href="/contacto" class="btn-secundario enlace-flecha" style="margin-top:24px; display:inline-flex; background:var(--tinta-900); color:var(--lima-500); border:0;">Diagnóstico sin costo <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</Layout>

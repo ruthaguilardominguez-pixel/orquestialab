@@ -1,0 +1,71 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const incluye = [
+  'Automatizaciones en producción en semanas, no meses',
+  'Conexión con las herramientas que ya usas (WhatsApp, Excel, ERP, CRM)',
+  'Agentes de IA entrenados con los datos reales de tu negocio',
+  'Registro y seguimiento sin capturar dos veces',
+  'Adopción sin fricción para el equipo',
+];
+
+const casos = [
+  {
+    titulo: 'Concilia',
+    cliente: 'Nuestros restaurantes',
+    texto: 'Nació en nuestros propios restaurantes. Necesitábamos que la operación corriera sola: cierre contable, compras y lista de compras, reportes de limpieza y producción, costeo de recetas e inventarios. Hoy Concilia se comercializa en México y Colombia.',
+    href: 'https://concilia.orquestialab.com/',
+    label: 'Conoce Concilia',
+  },
+];
+---
+<Layout
+  title="Automatización de procesos | OrquestiaLab"
+  description="Automatizamos los procesos repetitivos de tu empresa: captura, reportes, seguimiento y conexión entre WhatsApp, Excel, ERP y CRM. Diagnóstico sin costo."
+  path="/automatizacion-de-procesos"
+>
+  <section class="seccion-papel">
+    <div class="contenedor">
+      <p class="marca-etiqueta texto-suave">Automatización de procesos</p>
+      <h1 class="titulo-1" style="margin-top:8px; max-width:680px;">Quita el trabajo repetitivo de tu operación con <span class="caja">automatización</span>.</h1>
+      <p class="cuerpo-grande texto-suave" style="margin-top:16px; max-width:600px;">Para operaciones con tareas repetitivas y cuellos de botella. Conectamos las herramientas que ya usas, quitamos la captura doble y dejamos que tu equipo se enfoque en lo que de verdad mueve el negocio.</p>
+      <a href="/contacto" class="btn-principal enlace-flecha" style="margin-top:32px;">Diagnóstico sin costo <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="seccion-blanca">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Qué incluye</p>
+      <h2 class="titulo-2" style="margin-top:8px;">Automatización <span class="caja">a tu medida</span>.</h2>
+      <ul class="lista-marcada" style="margin-top:24px; max-width:560px;">
+        {incluye.map((it) => <li><span class="marcador">+</span><span class="cuerpo">{it}</span></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion-papel">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Un caso real</p>
+      <h2 class="titulo-2" style="margin-top:8px; max-width:560px;">Una operación que corre <span class="caja">sola</span>.</h2>
+      <div style="display:grid; gap:20px; margin-top:32px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        {casos.map((c) => (
+          <article class="tarjeta">
+            <h3 class="titulo-3">{c.titulo}</h3>
+            <p class="marca-etiqueta texto-suave" style="margin-top:6px;">{c.cliente}</p>
+            <p class="cuerpo texto-suave" style="margin-top:12px;">{c.texto}</p>
+            <a class="enlace enlace-flecha" style="margin-top:16px; display:inline-flex;" href={c.href} target="_blank" rel="noopener noreferrer">{c.label} <span aria-hidden="true">→</span></a>
+          </article>
+        ))}
+      </div>
+      <a href="/proyectos" class="enlace enlace-flecha" style="margin-top:24px; display:inline-flex;">Ver todos los proyectos <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="seccion-lima sobre-lima">
+    <div class="contenedor" style="text-align:center;">
+      <h2 class="titulo-1">¿Qué parte de tu operación se repite <span class="caja">todos los días</span>?</h2>
+      <p class="cuerpo-grande" style="margin-top:16px; max-width:480px; margin-inline:auto;">En un diagnóstico sin costo identificamos qué conviene automatizar primero.</p>
+      <a href="/contacto" class="btn-secundario enlace-flecha" style="margin-top:24px; display:inline-flex; background:var(--tinta-900); color:var(--lima-500); border:0;">Diagnóstico sin costo <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</Layout>

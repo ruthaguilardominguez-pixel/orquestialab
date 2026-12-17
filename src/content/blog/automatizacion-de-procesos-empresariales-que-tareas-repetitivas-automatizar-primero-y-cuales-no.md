@@ -121,7 +121,7 @@ El software a medida puede tener sentido cuando el proceso depende de reglas pro
 
 No se trata de asumir que una opción es mejor para todos. Compara el esfuerzo de configuración, las integraciones, el mantenimiento, los controles y la facilidad para adaptar el flujo cuando cambie la operación.
 
-En [OrquestiaLab](https://orquestialab.com/soluciones), el trabajo parte de entender cómo funciona tu operación y definir una solución acorde a sus procesos. Puedes conocer el [proceso de trabajo](https://orquestialab.com/proceso) para ver cómo se aborda ese análisis.
+En [OrquestiaLab](https://orquestialab.com/automatizacion-de-procesos), el trabajo parte de entender cómo funciona tu operación y definir una solución acorde a sus procesos. Puedes conocer el [proceso de trabajo](https://orquestialab.com/proceso) para ver cómo se aborda ese análisis.
 
 **Elige la herramienta que resuelva el proceso con claridad y control.**
 

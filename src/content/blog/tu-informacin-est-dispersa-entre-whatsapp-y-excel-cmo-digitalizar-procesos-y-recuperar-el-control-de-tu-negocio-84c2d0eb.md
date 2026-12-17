@@ -137,6 +137,6 @@ Recuperar el control no requiere digitalizar todo al mismo tiempo. Empieza por l
 
 Cuando los datos operativos están conectados, puedes consultar qué está pasando, quién tiene cada responsabilidad y qué acción sigue. Así dependes menos de revisar conversaciones y hojas dispersas para tomar decisiones.
 
-En OrquestiaLab, el trabajo comienza por entender cómo opera tu negocio. Después, analizamos y diseñamos procesos, digitalizamos tareas, conectamos información y automatizamos los pasos adecuados con software y dashboards personalizados. [Conoce nuestro proceso](https://orquestialab.com/proceso) y [explora nuestras soluciones](https://orquestialab.com/soluciones).
+En OrquestiaLab, el trabajo comienza por entender cómo opera tu negocio. Después, analizamos y diseñamos procesos, digitalizamos tareas, conectamos información y automatizamos los pasos adecuados con software y dashboards personalizados. [Conoce nuestro proceso](https://orquestialab.com/proceso) y [explora nuestras soluciones](https://orquestialab.com/bots-de-whatsapp).
 
 Si quieres ordenar un proceso específico, [conversemos sobre el reto operativo que necesitas resolver](https://orquestialab.com/contacto).
