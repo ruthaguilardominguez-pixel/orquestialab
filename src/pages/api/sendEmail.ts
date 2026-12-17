@@ -49,7 +49,7 @@ export const POST: APIRoute = async ({ request }) => {
     const filas = REQUIRED.map((f) => `<p><strong>${f}:</strong> ${String(data[f]).replace(/</g, '&lt;')}</p>`).join('\n');
 
     await transporter.sendMail({
-      from: `"OrquestiaLab — Contacto" <${SMTP_USER}>`,
+      from: `"OrquestIAlab — Contacto" <${SMTP_USER}>`,
       to: destinatario,
       replyTo: String(data.email),
       subject: `Nuevo contacto: ${String(data.name)} (${String(data.company)})`,

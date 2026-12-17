@@ -1,6 +1,6 @@
 ---
 title: "Cómo elegir un software para pymes sin arrepentirse: criterios y errores comunes"
-description: "Lee en el blog de OrquestiaLab: Cómo elegir un software para pymes sin arrepentirse: criterios y errores comunes"
+description: "Lee en el blog de OrquestIAlab: Cómo elegir un software para pymes sin arrepentirse: criterios y errores comunes"
 pubDate: 2026-11-22
 image: "/images/blog/como-elegir-un-software-para-pymes-sin-arrepentirse-criterios-y-errores-comunes-1.webp"
 imageAlt: "Tableta y teléfono con una interfaz de evaluación de software en modo oscuro"

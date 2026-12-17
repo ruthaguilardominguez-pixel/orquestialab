@@ -1,6 +1,6 @@
 ---
 title: "Automatizar WhatsApp en tu empresa: cómo atender por chat sin perder el contexto de tu operación"
-description: "Lee en el blog de OrquestiaLab: Automatizar WhatsApp en tu empresa: cómo atender por chat sin perder el contexto de tu operación"
+description: "Lee en el blog de OrquestIAlab: Automatizar WhatsApp en tu empresa: cómo atender por chat sin perder el contexto de tu operación"
 pubDate: 2026-12-01
 image: "/images/blog/automatizar-whatsapp-en-tu-empresa-como-atender-por-chat-sin-perder-el-contexto-de-tu-operacion-1.webp"
 imageAlt: "Teléfono y tablet con una conversación de WhatsApp vinculada al estado operativo de un pedido"
@@ -141,4 +141,4 @@ Depende del proceso, de la calidad de los datos y de las conexiones necesarias. 
 
 Para **automatizar WhatsApp** de forma útil, no basta con contestar más rápido. Necesitas definir qué consultas puede resolver el sistema, qué información debe consultar y cuándo debe intervenir una persona. El resultado es un chat más conectado con pedidos, agenda, cobros y el trabajo de tu equipo.
 
-En OrquestiaLab, primero analizamos cómo funciona tu operación y después identificamos qué conviene conectar o automatizar. [Conoce nuestras soluciones](https://orquestialab.com/bots-de-whatsapp), [revisa nuestro proceso](https://orquestialab.com/proceso) o [conversemos sobre tu operación](https://orquestialab.com/contacto).
+En OrquestIAlab, primero analizamos cómo funciona tu operación y después identificamos qué conviene conectar o automatizar. [Conoce nuestras soluciones](https://orquestialab.com/bots-de-whatsapp), [revisa nuestro proceso](https://orquestialab.com/proceso) o [conversemos sobre tu operación](https://orquestialab.com/contacto).

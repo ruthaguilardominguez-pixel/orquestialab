@@ -1,6 +1,6 @@
 ---
 title: "Postventa: cómo organizar el después de la venta para no perder la recompra"
-description: "Lee en el blog de OrquestiaLab: Postventa: cómo organizar el después de la venta para no perder la recompra"
+description: "Lee en el blog de OrquestIAlab: Postventa: cómo organizar el después de la venta para no perder la recompra"
 pubDate: 2026-12-10
 image: "/images/blog/postventa-como-organizar-el-despues-de-la-venta-para-no-perder-la-recompra-1.webp"
 imageAlt: "Ficha de postventa en una tableta con datos de garantía y próxima revisión de un equipo instalado"

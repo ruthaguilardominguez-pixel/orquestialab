@@ -25,7 +25,7 @@ const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueO
             <div style="padding:28px;">
               <p class="cuerpo texto-suave" style="font-size:13px;">{post.data.pubDate.toISOString().slice(0, 10)}</p>
               <h2 class="titulo-3" style="margin-top:12px;">{post.data.title}</h2>
-              <p class="cuerpo texto-suave" style="margin-top:16px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;">{post.data.description.replace(/^Lee en el blog de OrquestiaLab: /, '')}</p>
+              <p class="cuerpo texto-suave" style="margin-top:16px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;">{post.data.description.replace(/^Lee en el blog de OrquestIAlab: /, '')}</p>
               <span class="enlace enlace-flecha" style="margin-top:24px; display:inline-flex;">Leer artículo <span aria-hidden="true">→</span></span>
             </div>
           </a>

@@ -1,6 +1,6 @@
 ---
 title: "Integración de sistemas: cómo hacer que tus herramientas dejen de trabajar en silos"
-description: "Lee en el blog de OrquestiaLab: Integración de sistemas: cómo hacer que tus herramientas dejen de trabajar en silos"
+description: "Lee en el blog de OrquestIAlab: Integración de sistemas: cómo hacer que tus herramientas dejen de trabajar en silos"
 pubDate: 2026-11-25
 image: "/images/blog/integracion-de-sistemas-como-hacer-que-tus-herramientas-dejen-de-trabajar-en-silos-1.webp"
 imageAlt: "Dispositivos empresariales con datos de ERP, punto de venta e inventario conectados"
@@ -137,7 +137,7 @@ Después, prioriza según la frecuencia del trabajo manual, el tiempo que consum
 
 Prueba esa conexión, revisa si los datos llegan correctamente y ajusta las reglas con quienes usan el proceso. Cuando el flujo sea estable, podrás evaluar el siguiente.
 
-Este enfoque gradual también ayuda a descubrir si necesitas una API disponible, una importación programada, una plataforma o desarrollo específico. En [OrquestiaLab](https://orquestialab.com/proceso), el trabajo parte de analizar la operación y definir prioridades antes de implementar. Puedes conocer nuestras [soluciones de software, automatización e integración](https://orquestialab.com/automatizacion-de-procesos).
+Este enfoque gradual también ayuda a descubrir si necesitas una API disponible, una importación programada, una plataforma o desarrollo específico. En [OrquestIAlab](https://orquestialab.com/proceso), el trabajo parte de analizar la operación y definir prioridades antes de implementar. Puedes conocer nuestras [soluciones de software, automatización e integración](https://orquestialab.com/automatizacion-de-procesos).
 
 **Un flujo bien resuelto aporta más que muchas conexiones sin prioridades.**
 

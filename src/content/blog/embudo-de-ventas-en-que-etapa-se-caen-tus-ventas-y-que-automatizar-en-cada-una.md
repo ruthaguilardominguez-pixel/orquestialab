@@ -1,6 +1,6 @@
 ---
 title: "Embudo de ventas: en qué etapa se caen tus ventas y qué automatizar en cada una"
-description: "Lee en el blog de OrquestiaLab: Embudo de ventas: en qué etapa se caen tus ventas y qué automatizar en cada una"
+description: "Lee en el blog de OrquestIAlab: Embudo de ventas: en qué etapa se caen tus ventas y qué automatizar en cada una"
 pubDate: 2026-12-08
 image: "/images/blog/embudo-de-ventas-en-que-etapa-se-caen-tus-ventas-y-que-automatizar-en-cada-una-1.webp"
 imageAlt: "Embudo de ventas en un tablero comercial donde una etapa intermedia se ve más débil que las demás"
@@ -119,4 +119,4 @@ Ciérralas como perdidas y registra el motivo con el nivel de detalle que puedas
 
 Un embudo útil no empieza con una lista más larga ni con más recordatorios. Empieza por nombrar tus etapas, definir qué evidencia permite avanzar y asegurar que cada oportunidad activa tenga responsable y próxima fecha.
 
-Si quieres ordenar ese recorrido, puedes conocer las [soluciones de OrquestiaLab](https://orquestialab.com/automatizacion-de-procesos), revisar [cómo trabajamos](https://orquestialab.com/proceso) o [conversar con el equipo](https://orquestialab.com/contacto).
+Si quieres ordenar ese recorrido, puedes conocer las [soluciones de OrquestIAlab](https://orquestialab.com/automatizacion-de-procesos), revisar [cómo trabajamos](https://orquestialab.com/proceso) o [conversar con el equipo](https://orquestialab.com/contacto).

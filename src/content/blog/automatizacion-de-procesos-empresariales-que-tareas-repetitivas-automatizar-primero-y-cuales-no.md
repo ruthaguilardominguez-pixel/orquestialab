@@ -1,6 +1,6 @@
 ---
 title: "Automatización de procesos empresariales: qué tareas repetitivas automatizar primero (y cuáles no)"
-description: "Lee en el blog de OrquestiaLab: Automatización de procesos empresariales: qué tareas repetitivas automatizar primero (y cuáles no)"
+description: "Lee en el blog de OrquestIAlab: Automatización de procesos empresariales: qué tareas repetitivas automatizar primero (y cuáles no)"
 pubDate: 2026-11-29
 image: "/images/blog/automatizacion-de-procesos-empresariales-que-tareas-repetitivas-automatizar-primero-y-cuales-no-1.webp"
 imageAlt: "Tableta y teléfono con un tablero de automatización de procesos empresariales en modo oscuro"
@@ -121,7 +121,7 @@ El software a medida puede tener sentido cuando el proceso depende de reglas pro
 
 No se trata de asumir que una opción es mejor para todos. Compara el esfuerzo de configuración, las integraciones, el mantenimiento, los controles y la facilidad para adaptar el flujo cuando cambie la operación.
 
-En [OrquestiaLab](https://orquestialab.com/automatizacion-de-procesos), el trabajo parte de entender cómo funciona tu operación y definir una solución acorde a sus procesos. Puedes conocer el [proceso de trabajo](https://orquestialab.com/proceso) para ver cómo se aborda ese análisis.
+En [OrquestIAlab](https://orquestialab.com/automatizacion-de-procesos), el trabajo parte de entender cómo funciona tu operación y definir una solución acorde a sus procesos. Puedes conocer el [proceso de trabajo](https://orquestialab.com/proceso) para ver cómo se aborda ese análisis.
 
 **Elige la herramienta que resuelva el proceso con claridad y control.**
 
@@ -147,4 +147,4 @@ Antes de automatizarlo, identifica qué partes son estables y cuáles dependen d
 
 La automatización de procesos empresariales funciona mejor cuando responde a una necesidad operativa definida. Identifica una tarea que se repite, revisa sus reglas y datos, y prueba una mejora que puedas evaluar. Después tendrás más claridad para decidir qué conviene automatizar a continuación.
 
-Si quieres analizar qué tareas de tu negocio podrían automatizarse y qué tipo de solución tendría sentido, [conversa con OrquestiaLab](https://orquestialab.com/contacto).
+Si quieres analizar qué tareas de tu negocio podrían automatizarse y qué tipo de solución tendría sentido, [conversa con OrquestIAlab](https://orquestialab.com/contacto).

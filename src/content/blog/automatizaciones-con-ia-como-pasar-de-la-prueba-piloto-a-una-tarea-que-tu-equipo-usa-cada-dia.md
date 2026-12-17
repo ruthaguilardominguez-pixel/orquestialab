@@ -1,6 +1,6 @@
 ---
 title: "Automatizaciones con IA: cómo pasar de la prueba piloto a una tarea que tu equipo usa cada día"
-description: "Lee en el blog de OrquestiaLab: Automatizaciones con IA: cómo pasar de la prueba piloto a una tarea que tu equipo usa cada día"
+description: "Lee en el blog de OrquestIAlab: Automatizaciones con IA: cómo pasar de la prueba piloto a una tarea que tu equipo usa cada día"
 pubDate: 2026-11-26
 image: "/images/blog/automatizaciones-con-ia-como-pasar-de-la-prueba-piloto-a-una-tarea-que-tu-equipo-usa-cada-dia-1.webp"
 imageAlt: "Tablet y teléfono con una interfaz de flujo de trabajo en modo oscuro"
@@ -119,7 +119,7 @@ Para favorecer la adopción, suele convenir que la automatización llegue a la h
 
 Un desarrollo a medida tiene sentido en otro escenario: cuando el proceso es propio, involucra varios roles y las soluciones disponibles obligan a mantener pasos manuales alrededor. Ahí la herramienta lista no falla por su calidad, sino porque no encaja con la forma en que tu operación ya trabaja.
 
-Puedes revisar cómo se aborda ese análisis en las [soluciones de OrquestiaLab](https://orquestialab.com/automatizacion-de-procesos). La pregunta de fondo sigue siendo la misma: qué opción hace que la tarea ocurra sin fricción en el día de quien la ejecuta.
+Puedes revisar cómo se aborda ese análisis en las [soluciones de OrquestIAlab](https://orquestialab.com/automatizacion-de-procesos). La pregunta de fondo sigue siendo la misma: qué opción hace que la tarea ocurra sin fricción en el día de quien la ejecuta.
 
 **Elige la opción que se integre al trabajo real, no la que se vea mejor en la presentación.**
 
@@ -145,4 +145,4 @@ No necesariamente. Integrar la automatización en las herramientas habituales pu
 
 Una automatización con IA se vuelve parte del trabajo cuando tiene un lugar claro en la rutina, una persona que responde por ella y una forma sencilla de medir y corregir resultados. La prueba sirve para aprender; la adopción empieza cuando el equipo sabe cuándo usarla y qué hacer después.
 
-Si quieres revisar cómo encaja la inteligencia artificial para empresas en tus procesos, conoce las [soluciones de OrquestiaLab](https://orquestialab.com/automatizacion-de-procesos) y nuestro [proceso de trabajo](https://orquestialab.com/proceso). Para conversar sobre una situación concreta de tu operación, [contáctanos](https://orquestialab.com/contacto).
+Si quieres revisar cómo encaja la inteligencia artificial para empresas en tus procesos, conoce las [soluciones de OrquestIAlab](https://orquestialab.com/automatizacion-de-procesos) y nuestro [proceso de trabajo](https://orquestialab.com/proceso). Para conversar sobre una situación concreta de tu operación, [contáctanos](https://orquestialab.com/contacto).

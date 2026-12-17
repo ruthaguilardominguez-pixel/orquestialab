@@ -1,6 +1,6 @@
 ---
 title: "Retorno de inversión en automatización: cómo medirlo con números que puedas defender"
-description: "Lee en el blog de OrquestiaLab: Retorno de inversión en automatización: cómo medirlo con números que puedas defender"
+description: "Lee en el blog de OrquestIAlab: Retorno de inversión en automatización: cómo medirlo con números que puedas defender"
 pubDate: 2026-12-15
 image: "/images/blog/retorno-de-inversion-en-automatizacion-como-medirlo-con-numeros-que-puedas-defender-1.webp"
 imageAlt: "Pantalla de análisis con una comparación antes y después y una curva de recuperación para medir el retorno de la inversión en automatización"
