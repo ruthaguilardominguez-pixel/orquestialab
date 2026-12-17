@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 
 export const prerender = true;
 
-const PAGINAS = ['', 'soluciones', 'proyectos', 'proceso', 'nosotros', 'contacto', 'blog'];
+const PAGINAS = ['', 'soluciones', 'automatizacion-de-procesos', 'bots-de-whatsapp', 'dashboards', 'software-a-medida', 'proyectos', 'proceso', 'nosotros', 'contacto', 'blog'];
 
 export const GET: APIRoute = async ({ site }) => {
   const base = site?.toString().replace(/\/$/, '') || 'https://orquestialab.com';

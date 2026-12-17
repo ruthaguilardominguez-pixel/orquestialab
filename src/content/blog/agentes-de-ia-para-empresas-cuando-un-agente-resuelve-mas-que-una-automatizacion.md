@@ -1,6 +1,6 @@
 ---
 title: "Agentes de IA para empresas: cuándo un agente resuelve más que una automatización"
-description: "Lee en el blog de OrquestiaLab: Agentes de IA para empresas: cuándo un agente resuelve más que una automatización"
+description: "Lee en el blog de OrquestIAlab: Agentes de IA para empresas: cuándo un agente resuelve más que una automatización"
 pubDate: 2026-11-20
 image: "/images/blog/agentes-de-ia-para-empresas-cuando-un-agente-resuelve-mas-que-una-automatizacion-1.webp"
 imageAlt: "Tableta con una interfaz de operaciones que contrasta un flujo de reglas fijas con un recorrido adaptable de un agente de IA"
@@ -125,6 +125,6 @@ Esta ruta coincide con un principio práctico de AWS: empezar con una solución 
 
 Cuando el sistema está bien armado, el agente se ocupa de las partes repetitivas que requieren interpretar información y preparar el siguiente paso. El equipo conserva la responsabilidad de revisar las acciones sensibles, resolver las excepciones y aportar el contexto que una herramienta no tiene.
 
-El resultado que buscas no es sumar tecnología por sí misma. Es pasar de información dispersa y decisiones manuales a un proceso más claro, conectado y revisable. En [OrquestiaLab](https://orquestialab.com/soluciones), el punto de partida es entender cómo funciona tu operación y diseñar una solución adecuada; puedes conocer ese enfoque en nuestro [proceso de trabajo](https://orquestialab.com/proceso).
+El resultado que buscas no es sumar tecnología por sí misma. Es pasar de información dispersa y decisiones manuales a un proceso más claro, conectado y revisable. En [OrquestIAlab](https://orquestialab.com/automatizacion-de-procesos), el punto de partida es entender cómo funciona tu operación y diseñar una solución adecuada; puedes conocer ese enfoque en nuestro [proceso de trabajo](https://orquestialab.com/proceso).
 
 Si tienes un proceso en mente y quieres decidir si necesita reglas, un paso de IA o un agente, [conversemos sobre tu operación](https://orquestialab.com/contacto).

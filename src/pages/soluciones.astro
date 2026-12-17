@@ -2,13 +2,14 @@
 import Layout from '../layouts/Layout.astro';
 
 const soluciones = [
-  { num: '01', titulo: 'Diagnóstico de procesos', intro: 'Antes de construir, entendemos. Observamos cómo se mueve la información, cómo trabaja tu equipo y dónde se está perdiendo tiempo.', items: ['Mapa de procesos actuales', 'Entrevistas con las personas clave', 'Identificación de cuellos de botella', 'Plan priorizado de oportunidades'] },
-  { num: '02', titulo: 'Software a medida', intro: 'Creamos sistemas que se sienten propios porque nacen de tu operación. Solo lo que necesitas, conectado y listo para crecer contigo.', items: ['Diseño de experiencia para tu equipo', 'Desarrollo de módulos por etapas', 'Integración con tus herramientas actuales', 'Acompañamiento para adopción'] },
-  { num: '03', titulo: 'Dashboards y automatización', intro: 'Deja de perseguir reportes. Conectamos tus fuentes de información y automatizamos tareas para que puedas ver y actuar en el momento.', items: ['Indicadores clave del negocio', 'Dashboards claros y en tiempo real', 'Alertas y flujos automáticos', 'Mantenimiento y evolución continua'] },
+  { num: '01', titulo: 'Diagnóstico de procesos', intro: 'Antes de construir, entendemos. Observamos cómo se mueve la información, cómo trabaja tu equipo y dónde se está perdiendo tiempo.', items: ['Mapa de procesos actuales', 'Entrevistas con las personas clave', 'Identificación de cuellos de botella', 'Plan priorizado de oportunidades'], href: '/automatizacion-de-procesos', label: 'Automatización de procesos' },
+  { num: '02', titulo: 'Bots de WhatsApp', intro: 'Conectamos tu WhatsApp Business a tus datos reales, para registrar y responder sin perder el contexto de tu operación.', items: ['WhatsApp Business API conectado a tu sistema', 'Consulta de pedidos, inventario o finanzas en tiempo real', 'Registro automático de cada conversación', 'Traspaso a una persona cuando hace falta criterio'], href: '/bots-de-whatsapp', label: 'Bots de WhatsApp' },
+  { num: '03', titulo: 'Software a medida', intro: 'Creamos sistemas que se sienten propios porque nacen de tu operación. Solo lo que necesitas, conectado y listo para crecer contigo.', items: ['Diseño de experiencia para tu equipo', 'Desarrollo de módulos por etapas', 'Integración con tus herramientas actuales', 'Acompañamiento para adopción'], href: '/software-a-medida', label: 'Software a medida' },
+  { num: '04', titulo: 'Dashboards y automatización', intro: 'Deja de perseguir reportes. Conectamos tus fuentes de información y automatizamos tareas para que puedas ver y actuar en el momento.', items: ['Indicadores clave del negocio', 'Dashboards claros y en tiempo real', 'Alertas y flujos automáticos', 'Mantenimiento y evolución continua'], href: '/dashboards', label: 'Dashboards' },
 ];
 ---
 <Layout
-  title="Soluciones | OrquestiaLab"
+  title="Soluciones | OrquestIAlab"
   description="Diagnóstico de procesos, software a medida, dashboards y automatización para que tu negocio opere con claridad."
   path="/soluciones"
 >
@@ -23,7 +24,7 @@ const soluciones = [
           <article class="tarjeta" style="display:grid; gap:20px; grid-template-columns:repeat(auto-fit,minmax(200px,1fr));">
             <div>
               <p class="marca-etiqueta texto-suave">{s.num}</p>
-              <p class="cuerpo texto-suave" style="margin-top:4px;">Solución OrquestiaLab</p>
+              <p class="cuerpo texto-suave" style="margin-top:4px;">Solución OrquestIAlab</p>
             </div>
             <div>
               <h2 class="titulo-2">{s.titulo}</h2>
@@ -34,6 +35,7 @@ const soluciones = [
               <ul class="lista-marcada" style="margin-top:8px;">
                 {s.items.map((it) => <li><span class="marcador">+</span><span class="cuerpo">{it}</span></li>)}
               </ul>
+              <a href={s.href} class="enlace enlace-flecha" style="margin-top:16px; display:inline-flex;">Más sobre {s.label} <span aria-hidden="true">→</span></a>
             </div>
           </article>
         ))}

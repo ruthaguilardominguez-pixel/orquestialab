@@ -1,6 +1,6 @@
 ---
 title: "Postventa: cómo organizar el después de la venta para no perder la recompra"
-description: "Lee en el blog de OrquestiaLab: Postventa: cómo organizar el después de la venta para no perder la recompra"
+description: "Lee en el blog de OrquestIAlab: Postventa: cómo organizar el después de la venta para no perder la recompra"
 pubDate: 2026-12-10
 image: "/images/blog/postventa-como-organizar-el-despues-de-la-venta-para-no-perder-la-recompra-1.webp"
 imageAlt: "Ficha de postventa en una tableta con datos de garantía y próxima revisión de un equipo instalado"
@@ -135,4 +135,4 @@ Una ficha completa, un registro breve por caso y recordatorios bien definidos pu
 
 El principio es sencillo: **una postventa sin ficha de entrega no es un servicio, es empezar de cero cada vez**.
 
-Si quieres revisar cómo ordenar esta parte de tu operación, conoce nuestras [soluciones](https://orquestialab.com/soluciones) y nuestro [proceso de trabajo](https://orquestialab.com/proceso). También puedes [conversar con el equipo](https://orquestialab.com/contacto) sobre el punto de partida adecuado para tu negocio.
+Si quieres revisar cómo ordenar esta parte de tu operación, conoce nuestras [soluciones](https://orquestialab.com/automatizacion-de-procesos) y nuestro [proceso de trabajo](https://orquestialab.com/proceso). También puedes [conversar con el equipo](https://orquestialab.com/contacto) sobre el punto de partida adecuado para tu negocio.

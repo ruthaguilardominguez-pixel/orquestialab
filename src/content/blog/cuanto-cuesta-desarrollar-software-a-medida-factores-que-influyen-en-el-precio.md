@@ -1,6 +1,6 @@
 ---
 title: "¿Cuánto cuesta desarrollar software a medida? Factores que influyen en el precio"
-description: "Lee en el blog de OrquestiaLab: ¿Cuánto cuesta desarrollar software a medida? Factores que influyen en el precio"
+description: "Lee en el blog de OrquestIAlab: ¿Cuánto cuesta desarrollar software a medida? Factores que influyen en el precio"
 pubDate: 2026-12-04
 image: "/images/blog/cuanto-cuesta-desarrollar-software-a-medida-factores-que-influyen-en-el-precio-1.webp"
 imageAlt: "Tableta oscura con interfaz de software a medida y desglose de módulos y costos en verde lima"
@@ -101,7 +101,7 @@ No necesariamente. Empezar con una versión enfocada puede ayudarte a validar el
 
 Esto no significa construir con prisa ni dejar de lado aspectos importantes. Significa acordar qué debe resolver la primera etapa y cómo sabrás si funciona. Después, puedes ajustar y añadir módulos con base en el uso real.
 
-En OrquestiaLab, el punto de partida es entender cómo opera tu negocio. Después se priorizan los procesos, se diseña la solución y se conectan la información y las herramientas necesarias. Puedes conocer nuestro [proceso de trabajo](https://orquestialab.com/proceso) y las opciones de [software a medida, dashboards y automatización](https://orquestialab.com/soluciones).
+En OrquestIAlab, el punto de partida es entender cómo opera tu negocio. Después se priorizan los procesos, se diseña la solución y se conectan la información y las herramientas necesarias. Puedes conocer nuestro [proceso de trabajo](https://orquestialab.com/proceso) y las opciones de [software a medida, dashboards y automatización](https://orquestialab.com/software-a-medida).
 
 **Una primera etapa bien delimitada te da claridad antes de comprometerte con un sistema más amplio.**
 
@@ -134,4 +134,4 @@ El costo del desarrollo de software a medida no se define por la cantidad de fun
 
 Antes de pedir una cifra, identifica dónde se pierde tiempo o información y qué resultado necesitas cambiar. Con ese punto de partida, será más sencillo diseñar una solución gradual, comparar propuestas y decidir qué vale la pena construir primero.
 
-Si quieres revisar por dónde empezar, puedes [conversar con OrquestiaLab sobre tu operación](https://orquestialab.com/contacto).
+Si quieres revisar por dónde empezar, puedes [conversar con OrquestIAlab sobre tu operación](https://orquestialab.com/contacto).

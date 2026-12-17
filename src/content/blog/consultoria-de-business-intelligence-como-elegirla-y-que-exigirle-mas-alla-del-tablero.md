@@ -1,6 +1,6 @@
 ---
 title: "Consultoría de business intelligence: cómo elegirla y qué exigirle más allá del tablero"
-description: "Lee en el blog de OrquestiaLab: Consultoría de business intelligence: cómo elegirla y qué exigirle más allá del tablero"
+description: "Lee en el blog de OrquestIAlab: Consultoría de business intelligence: cómo elegirla y qué exigirle más allá del tablero"
 pubDate: 2026-11-24
 image: "/images/blog/consultoria-de-business-intelligence-como-elegirla-y-que-exigirle-mas-alla-del-tablero-1.webp"
 imageAlt: "Panel de business intelligence conectado con una decisión operativa en un entorno de trabajo oscuro"
@@ -132,9 +132,9 @@ Tu equipo no necesita construir la solución, pero sí participar en las definic
 
 ## El siguiente paso es entender cómo se mueve tu información
 
-En OrquestiaLab empezamos por analizar cómo trabaja tu negocio. Después diseñamos un proceso que tu equipo pueda hacer suyo, conectamos las fuentes necesarias y automatizamos tareas repetitivas. El alcance se define desde la operación, no desde una herramienta aislada.
+En OrquestIAlab empezamos por analizar cómo trabaja tu negocio. Después diseñamos un proceso que tu equipo pueda hacer suyo, conectamos las fuentes necesarias y automatizamos tareas repetitivas. El alcance se define desde la operación, no desde una herramienta aislada.
 
-Puedes conocer [nuestro proceso](https://orquestialab.com/proceso), revisar las [soluciones de OrquestiaLab](https://orquestialab.com/soluciones) o [conversar con el equipo](https://orquestialab.com/contacto) sobre el punto donde hoy se dispersa la información.
+Puedes conocer [nuestro proceso](https://orquestialab.com/proceso), revisar las [soluciones de OrquestIAlab](https://orquestialab.com/dashboards) o [conversar con el equipo](https://orquestialab.com/contacto) sobre el punto donde hoy se dispersa la información.
 
 **Empieza por una decisión que quieras mejorar. Lo demás se puede ordenar paso a paso.**
 

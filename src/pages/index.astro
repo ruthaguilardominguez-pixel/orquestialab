@@ -4,10 +4,10 @@ import Layout from '../layouts/Layout.astro';
 const industrias = ['Construcción', 'Retail y comercio', 'Deportes y entretenimiento', 'Servicios profesionales', 'Salud', 'Educación', 'Logística', 'Gastronomía'];
 
 const formas = [
-  { num: '01', titulo: 'CONSULTORÍA Y DIAGNÓSTICO', tag: 'Pymes · Enterprise', intro: 'Para empresas que necesitan certeza antes de invertir', items: ['Mapeo de procesos y fricción operativa', 'Diagnóstico de dónde se pierde tiempo y dinero', 'Backlog priorizado con ROI estimado', 'Evaluación de qué automatizar y qué no', 'Roadmap claro antes de escribir una línea de código'], cierre: 'Certeza antes de invertir.' },
-  { num: '02', titulo: 'AUTOMATIZACIÓN E INTELIGENCIA ARTIFICIAL', tag: 'Pymes · Enterprise', intro: 'Para operaciones con tareas repetitivas y cuellos de botella', items: ['Automatizaciones en producción en semanas, no meses', 'Conexión con las herramientas que ya usas (WhatsApp, Excel, ERP, CRM)', 'Agentes de IA entrenados con los datos reales de tu negocio', 'Registro y seguimiento sin capturar dos veces', 'Adopción sin fricción para el equipo'], cierre: 'Tu operación conectada y sin trabajo repetitivo.' },
-  { num: '03', titulo: 'SOFTWARE A MEDIDA', tag: 'Startups · Pymes · Enterprise', intro: 'Para construir el sistema exacto que tu negocio necesita', items: ['Plataforma lista por fases, con entregas continuas', 'Diseño pensado para que tu equipo de verdad la use', 'Dashboards e indicadores del negocio en un solo lugar', 'Escalable cuando el negocio crece', 'Sin deuda técnica y con soporte real'], cierre: 'El sistema que se adapta a tu negocio, no al revés.' },
-  { num: '04', titulo: 'EVOLUCIÓN CONTINUA', tag: 'Pymes · Enterprise', intro: 'Para negocios que ya tienen sistemas y quieren mejorarlos', items: ['Roadmap vivo de 6 o 12 meses', 'Mejoras continuas cada sprint', 'Nuevos módulos según lo que pida la operación', 'Analítica y reportes que evolucionan con el negocio', 'Acompañamiento consultivo, no solo soporte'], cierre: 'Tu sistema mejora mes con mes.' },
+  { num: '01', titulo: 'CONSULTORÍA Y DIAGNÓSTICO', tag: 'Pymes · Enterprise', intro: 'Para empresas que necesitan certeza antes de invertir', items: ['Mapeo de procesos y fricción operativa', 'Diagnóstico de dónde se pierde tiempo y dinero', 'Backlog priorizado con ROI estimado', 'Evaluación de qué automatizar y qué no', 'Roadmap claro antes de escribir una línea de código'], cierre: 'Certeza antes de invertir.', href: '/automatizacion-de-procesos' },
+  { num: '02', titulo: 'AUTOMATIZACIÓN E INTELIGENCIA ARTIFICIAL', tag: 'Pymes · Enterprise', intro: 'Para operaciones con tareas repetitivas y cuellos de botella', items: ['Automatizaciones en producción en semanas, no meses', 'Conexión con las herramientas que ya usas (WhatsApp, Excel, ERP, CRM)', 'Agentes de IA entrenados con los datos reales de tu negocio', 'Registro y seguimiento sin capturar dos veces', 'Adopción sin fricción para el equipo'], cierre: 'Tu operación conectada y sin trabajo repetitivo.', href: '/bots-de-whatsapp' },
+  { num: '03', titulo: 'SOFTWARE A MEDIDA', tag: 'Startups · Pymes · Enterprise', intro: 'Para construir el sistema exacto que tu negocio necesita', items: ['Plataforma lista por fases, con entregas continuas', 'Diseño pensado para que tu equipo de verdad la use', 'Dashboards e indicadores del negocio en un solo lugar', 'Escalable cuando el negocio crece', 'Sin deuda técnica y con soporte real'], cierre: 'El sistema que se adapta a tu negocio, no al revés.', href: '/software-a-medida' },
+  { num: '04', titulo: 'EVOLUCIÓN CONTINUA', tag: 'Pymes · Enterprise', intro: 'Para negocios que ya tienen sistemas y quieren mejorarlos', items: ['Roadmap vivo de 6 o 12 meses', 'Mejoras continuas cada sprint', 'Nuevos módulos según lo que pida la operación', 'Analítica y reportes que evolucionan con el negocio', 'Acompañamiento consultivo, no solo soporte'], cierre: 'Tu sistema mejora mes con mes.', href: '/dashboards' },
 ];
 
 const capacidades = [
@@ -67,7 +67,7 @@ const equipo = [
 ];
 
 const faqs = [
-  { q: '¿En qué se diferencia OrquestiaLab de una agencia de software?', a: 'No entregamos un proyecto y desaparecemos. Entendemos la operación, construimos lo que realmente necesita tu negocio y acompañamos su evolución.' },
+  { q: '¿En qué se diferencia OrquestIAlab de una agencia de software?', a: 'No entregamos un proyecto y desaparecemos. Entendemos la operación, construimos lo que realmente necesita tu negocio y acompañamos su evolución.' },
   { q: '¿Trabajan con negocios pequeños o solo con empresas grandes?', a: 'Trabajamos con ambos: desde un negocio con una sola sucursal hasta empresas con varias. El punto de partida es la complejidad real de tu operación, no el tamaño de tu empresa.' },
   { q: '¿Necesito tener mis procesos documentados para empezar?', a: 'No. De hecho, ese suele ser el punto de partida. Observamos cómo trabaja tu equipo hoy para convertir la operación real en procesos claros.' },
   { q: '¿Cuánto tarda en verse resultado?', a: 'Los primeros resultados suelen verse en las primeras semanas, con un alcance por fases que permite avanzar sin detener la operación.' },
@@ -75,15 +75,16 @@ const faqs = [
 ];
 ---
 <Layout
-  title="OrquestiaLab | Tu operación, en un solo sistema"
-  description="OrquestiaLab analiza, digitaliza y automatiza los procesos de negocios tradicionales. Hemos construido Cimiento, Concilia, Orquestia CRM y Orquestia CX para equipos que necesitan operar con menos fricción y más información."
+  title="OrquestIAlab — Automatización de procesos con IA y software a medida"
+  description="Automatizamos procesos, WhatsApp, conciliaciones y reportes de tu empresa con IA. Diagnóstico sin costo."
   path="/"
 >
   <section class="seccion-lima sobre-lima">
     <div class="contenedor">
       <p class="marca-etiqueta">Inteligencia de negocio + software a medida</p>
       <h1 class="display" style="margin-top:16px; max-width:820px;">Digitalizamos procesos, transformamos <span class="caja">industrias</span>.</h1>
-      <p class="cuerpo-grande" style="max-width:640px; margin-top:24px;">Diseñamos e implementamos software, automatizaciones e inteligencia artificial a la medida para modernizar las operaciones de empresas en industrias tradicionales.</p>
+      <p class="cuerpo-grande" style="max-width:640px; margin-top:16px; font-weight:600;">Automatización de procesos con IA para empresas en México</p>
+      <p class="cuerpo-grande" style="max-width:640px; margin-top:12px;">Diseñamos e implementamos software, automatizaciones e inteligencia artificial a la medida para modernizar las operaciones de empresas en industrias tradicionales.</p>
       <a href="/contacto" class="btn-principal enlace-flecha" style="margin-top:32px;">Hablemos de tu negocio <span aria-hidden="true">→</span></a>
 
       <div class="tarjeta panel" style="margin-top:64px; background:var(--tinta-900); color:var(--lima-500); display:flex; gap:24px; flex-wrap:wrap;">
@@ -123,6 +124,7 @@ const faqs = [
               {f.items.map((it) => <li><span class="marcador">+</span><span class="cuerpo">{it}</span></li>)}
             </ul>
             <p class="cuerpo" style="margin-top:16px; font-weight:600;">{f.cierre}</p>
+            <a href={f.href} class="enlace enlace-flecha" style="margin-top:16px; display:inline-flex;">Conoce más <span aria-hidden="true">→</span></a>
           </article>
         ))}
       </div>

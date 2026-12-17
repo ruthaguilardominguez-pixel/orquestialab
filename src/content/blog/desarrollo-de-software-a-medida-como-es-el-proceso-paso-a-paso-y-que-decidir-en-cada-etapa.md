@@ -1,6 +1,6 @@
 ---
 title: "Desarrollo de software a medida: cómo es el proceso paso a paso y qué decidir en cada etapa"
-description: "Lee en el blog de OrquestiaLab: Desarrollo de software a medida: cómo es el proceso paso a paso y qué decidir en cada etapa"
+description: "Lee en el blog de OrquestIAlab: Desarrollo de software a medida: cómo es el proceso paso a paso y qué decidir en cada etapa"
 pubDate: 2026-11-19
 image: "/images/blog/desarrollo-de-software-a-medida-como-es-el-proceso-paso-a-paso-y-que-decidir-en-cada-etapa-1.webp"
 imageAlt: "Laptop y teléfono con una interfaz oscura de gestión de operaciones y acentos verde lima"
@@ -148,4 +148,4 @@ Necesitas facilitar el acceso al proceso y a las personas que lo conocen, nombra
 
 Un proyecto bien encaminado convierte una operación dispersa en procesos más claros, información conectada y tareas más manejables. El punto de partida no es elegir funciones al azar: es conversar sobre qué ocurre hoy, dónde se atasca el trabajo y qué conviene mejorar primero.
 
-En OrquestiaLab seguimos un proceso que comienza por **analizar**, continúa al **diseñar** y busca **conectar** y **automatizar** lo que hace falta en tu operación. Conoce [cómo trabajamos](https://orquestialab.com/proceso) o revisa nuestras [soluciones de software a medida, dashboards y automatización](https://orquestialab.com/soluciones). Si quieres explorar por dónde empezar, conversemos sobre tu operación.
+En OrquestIAlab seguimos un proceso que comienza por **analizar**, continúa al **diseñar** y busca **conectar** y **automatizar** lo que hace falta en tu operación. Conoce [cómo trabajamos](https://orquestialab.com/proceso) o revisa nuestras [soluciones de software a medida, dashboards y automatización](https://orquestialab.com/software-a-medida). Si quieres explorar por dónde empezar, conversemos sobre tu operación.

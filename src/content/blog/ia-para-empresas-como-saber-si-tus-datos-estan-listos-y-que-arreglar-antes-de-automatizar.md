@@ -1,6 +1,6 @@
 ---
 title: "IA para empresas: cómo saber si tus datos están listos (y qué arreglar antes de automatizar)"
-description: "Lee en el blog de OrquestiaLab: IA para empresas: cómo saber si tus datos están listos (y qué arreglar antes de automatizar)"
+description: "Lee en el blog de OrquestIAlab: IA para empresas: cómo saber si tus datos están listos (y qué arreglar antes de automatizar)"
 pubDate: 2026-12-03
 image: "/images/blog/ia-para-empresas-como-saber-si-tus-datos-estan-listos-y-que-arreglar-antes-de-automatizar-1.webp"
 imageAlt: "IA para empresas: datos dispersos que se convierten en una fuente de información clara"
@@ -131,7 +131,7 @@ Si tu operación cabe en una herramienta estándar y tus datos ya están ordenad
 
 Si el dato nace en canales que no se hablan entre sí y tu forma de registrar depende de cómo opera tu negocio, una licencia por sí sola no resolverá el problema. Puede hacer falta un software de gestión a medida que capture la información en el punto de entrada y una automatización de procesos que mantenga una sola versión.
 
-Muchas veces, ordenar los datos requiere un software a medida pequeño, no un proyecto grande. Lo importante es comprender el proceso antes de elegir qué construir. Puedes conocer las [soluciones de OrquestiaLab](https://orquestialab.com/soluciones) y revisar [cómo es el proceso de trabajo](https://orquestialab.com/proceso).
+Muchas veces, ordenar los datos requiere un software a medida pequeño, no un proyecto grande. Lo importante es comprender el proceso antes de elegir qué construir. Puedes conocer las [soluciones de OrquestIAlab](https://orquestialab.com/automatizacion-de-procesos) y revisar [cómo es el proceso de trabajo](https://orquestialab.com/proceso).
 
 **Elige la herramienta después de entender qué debe registrar.**
 
@@ -161,4 +161,4 @@ No. Business intelligence ayuda a organizar y consultar información para tomar 
 
 No hace falta esperar a tener todo ordenado. Sí hace falta saber qué información necesita la IA para responder bien, de dónde sale, quién la cuida y quién puede verla. Con ese punto de partida, puedes definir qué arreglar antes de automatizar.
 
-Si quieres revisar el proceso y las opciones para tu operación, consulta las [soluciones](https://orquestialab.com/soluciones), conoce [nuestro proceso](https://orquestialab.com/proceso) o [conversemos sobre tu caso](https://orquestialab.com/contacto). **El primer paso es hacer visible cómo nace el dato.**
+Si quieres revisar el proceso y las opciones para tu operación, consulta las [soluciones](https://orquestialab.com/automatizacion-de-procesos), conoce [nuestro proceso](https://orquestialab.com/proceso) o [conversemos sobre tu caso](https://orquestialab.com/contacto). **El primer paso es hacer visible cómo nace el dato.**

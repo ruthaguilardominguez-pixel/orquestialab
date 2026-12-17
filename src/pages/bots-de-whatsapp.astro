@@ -1,0 +1,193 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+
+const incluye = [
+  'Conexión con WhatsApp Business API, el número oficial de tu empresa',
+  'El bot consulta tus datos reales antes de contestar',
+  'Registro automático de la conversación en tu sistema',
+  'Traspaso a una persona cuando hace falta criterio',
+  'Sin perder el contexto de pedidos, pagos o finanzas',
+];
+
+const casos = [
+  {
+    titulo: 'Cimiento',
+    cliente: 'AVM · Arquitectura y Construcción',
+    texto: 'La app de gestión de obra de AVM incluye un bot de WhatsApp que registra los gastos e ingresos de cada obra: el equipo escribe el gasto por chat y queda clasificado y registrado, sin tener que abrir ninguna app.',
+    href: 'https://www.cimiento.build/',
+    label: 'Conoce Cimiento',
+  },
+  {
+    titulo: 'Orquestia CX',
+    cliente: 'Ostara · Clínica de fertilidad',
+    texto: 'Ostara consulta sus finanzas al día alimentadas por un bot de WhatsApp, dentro del mismo acceso donde revisa sus visitas, su SEO y las respuestas de su encuesta de experiencia.',
+    href: '',
+    label: '',
+  },
+];
+
+const comoFunciona = [
+  { num: '01', titulo: 'Conectamos', texto: 'Conectamos tu número a WhatsApp Business API, sin perder el historial ni la atención que ya da tu equipo.' },
+  { num: '02', titulo: 'Consultamos', texto: 'El bot consulta tus datos reales —pedidos, inventario o finanzas— antes de responder, en vez de contestar a ciegas.' },
+  { num: '03', titulo: 'Registramos', texto: 'Cada conversación queda registrada automáticamente en tu sistema, sin que nadie tenga que capturarla dos veces.' },
+  { num: '04', titulo: 'Traspasamos', texto: 'Cuando hace falta criterio humano, el bot traspasa la conversación a tu equipo con todo el contexto.' },
+];
+
+const faqs = [
+  { q: '¿Puedo automatizar con el número que ya uso?', a: 'Depende de la configuración y de la plataforma que elijas. Antes de cambiar algo, confirma qué opciones existen para conservar el número, el historial y la atención del equipo.' },
+  { q: '¿Qué pasa con los mensajes de la noche?', a: 'Puedes definir una respuesta fuera de horario que informe cuándo retomará la atención y, si sirve, solicite algunos datos para preparar el seguimiento. Evita prometer una respuesta inmediata si nadie estará disponible.' },
+  { q: '¿El cliente va a notar que es un bot?', a: 'Puede notarlo si la conversación es repetitiva o no entiende su solicitud. Una respuesta clara, la posibilidad de pedir ayuda y un traspaso con contexto hacen que la atención sea más transparente y útil.' },
+  { q: '¿Cuánto tarda en notarse el cambio?', a: 'Depende del proceso, de la calidad de los datos y de las conexiones necesarias. Puedes evaluar el avance con indicadores de respuesta, resolución y traspaso, en lugar de asumir que automatizar implica resultados inmediatos.' },
+];
+
+const relacionadosSlugs = [
+  'automatizar-whatsapp-en-tu-empresa-como-atender-por-chat-sin-perder-el-contexto-de-tu-operacion',
+  'tu-informacin-est-dispersa-entre-whatsapp-y-excel-cmo-digitalizar-procesos-y-recuperar-el-control-de-tu-negocio-84c2d0eb',
+];
+const todosLosPosts = await getCollection('blog');
+const relacionados = relacionadosSlugs.map((slug) => todosLosPosts.find((p) => p.slug === slug)).filter(Boolean);
+
+const otrosServicios = [
+  { href: '/automatizacion-de-procesos', label: 'Automatización de procesos' },
+  { href: '/dashboards', label: 'Dashboards' },
+  { href: '/software-a-medida', label: 'Software a medida' },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+<Layout
+  title="Bots de WhatsApp con IA para empresas | OrquestIAlab"
+  description="Conectamos tu WhatsApp Business a tus datos reales: registro automático, respuestas con contexto y traspaso a una persona cuando hace falta criterio. Diagnóstico sin costo."
+  path="/bots-de-whatsapp"
+>
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  <section class="seccion-papel">
+    <div class="contenedor">
+      <p class="marca-etiqueta texto-suave">WhatsApp Business API</p>
+      <h1 class="titulo-1" style="margin-top:8px; max-width:680px;">Bots de <span class="caja">WhatsApp</span> que no pierden el contexto de tu operación.</h1>
+      <p class="cuerpo-grande texto-suave" style="margin-top:16px; max-width:620px;">WhatsApp Business API es la forma en que tu número de WhatsApp se conecta a un sistema, no solo a un teléfono. En vez de que alguien conteste cada mensaje a mano, el bot puede leer la conversación, consultar tus pedidos, tu inventario o tus finanzas, y responder o registrar la información automáticamente.</p>
+      <a href="/contacto" class="btn-principal enlace-flecha" style="margin-top:32px;">Diagnóstico sin costo <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="seccion-blanca">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Qué incluye</p>
+      <h2 class="titulo-2" style="margin-top:8px;">Un bot conectado <span class="caja">a tus datos</span>.</h2>
+      <ul class="lista-marcada" style="margin-top:24px; max-width:560px;">
+        {incluye.map((it) => <li><span class="marcador">+</span><span class="cuerpo">{it}</span></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion-papel">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Casos reales</p>
+      <h2 class="titulo-2" style="margin-top:8px; max-width:560px;">Chats que <span class="caja">registran y avisan</span>.</h2>
+      <div style="display:grid; gap:20px; margin-top:32px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        {casos.map((c) => (
+          <article class="tarjeta">
+            <h3 class="titulo-3">{c.titulo}</h3>
+            <p class="marca-etiqueta texto-suave" style="margin-top:6px;">{c.cliente}</p>
+            <p class="cuerpo texto-suave" style="margin-top:12px;">{c.texto}</p>
+            {c.href && <a class="enlace enlace-flecha" style="margin-top:16px; display:inline-flex;" href={c.href} target="_blank" rel="noopener noreferrer">{c.label} <span aria-hidden="true">→</span></a>}
+          </article>
+        ))}
+      </div>
+      <a href="/proyectos" class="enlace enlace-flecha" style="margin-top:24px; display:inline-flex;">Ver todos los proyectos <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="seccion-blanca">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Cómo funciona</p>
+      <h2 class="titulo-2" style="margin-top:8px; max-width:560px;">Del mensaje a la <span class="caja">acción</span>.</h2>
+      <p class="cuerpo texto-suave" style="margin-top:12px; max-width:560px;">El bot no reemplaza a tu equipo: se encarga de lo repetitivo y avisa con contexto completo cuando una persona debe tomar la decisión.</p>
+      <div style="display:grid; gap:20px; margin-top:32px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+        {comoFunciona.map((p) => (
+          <article class="tarjeta">
+            <span class="marca-numero" style="font-size:28px; color:var(--oliva-700);">{p.num}</span>
+            <h3 class="titulo-3" style="margin-top:8px;">{p.titulo}</h3>
+            <p class="cuerpo texto-suave" style="margin-top:8px;">{p.texto}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion-papel">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Inversión</p>
+      <h2 class="titulo-2" style="margin-top:8px;">Cotización según alcance.</h2>
+      <p class="cuerpo-grande" style="margin-top:16px; max-width:560px;">Cada proyecto se cotiza según tus procesos y herramientas. Empezamos con un diagnóstico sin costo para darte un alcance y precio claros.</p>
+      <a href="/contacto" class="btn-principal enlace-flecha" style="margin-top:24px;">Diagnóstico sin costo <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="seccion-blanca">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Preguntas frecuentes</p>
+      <h2 class="titulo-2" style="margin-top:8px; max-width:600px;">Dudas comunes sobre <span class="caja">bots de WhatsApp</span>.</h2>
+      <p class="cuerpo texto-suave" style="margin-top:12px; max-width:600px;">Esto es lo que más preguntan los negocios antes de conectar su WhatsApp a un sistema.</p>
+      <div style="display:grid; gap:12px; margin-top:32px; max-width:760px;">
+        {faqs.map((f) => (
+          <details class="tarjeta">
+            <summary style="cursor:pointer; display:flex; justify-content:space-between; gap:12px; font-weight:600;">
+              <span>{f.q}</span>
+              <span aria-hidden="true">+</span>
+            </summary>
+            <p class="cuerpo texto-suave" style="margin-top:12px;">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {relacionados.length > 0 && (
+    <section class="seccion-papel">
+      <div class="contenedor">
+        <p class="cuerpo texto-suave">Artículos relacionados</p>
+        <h2 class="titulo-2" style="margin-top:8px;">Para seguir <span class="caja">leyendo</span>.</h2>
+        <p class="cuerpo texto-suave" style="margin-top:12px; max-width:600px;">Cómo atender por chat sin perder el contexto de tu operación, y cómo recuperar el control cuando la información vive dispersa entre WhatsApp y Excel.</p>
+        <div style="display:grid; gap:20px; margin-top:32px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+          {relacionados.map((post) => (
+            <a href={`/blog/${post.slug}`} class="tarjeta-post">
+              <div style="padding:24px;">
+                <h3 class="titulo-3">{post.data.title}</h3>
+                <span class="enlace enlace-flecha" style="margin-top:16px; display:inline-flex;">Leer artículo <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="seccion-blanca">
+    <div class="contenedor">
+      <p class="cuerpo texto-suave">Otros servicios</p>
+      <div style="display:flex; gap:16px; flex-wrap:wrap; margin-top:16px;">
+        {otrosServicios.map((s) => (
+          <a href={s.href} class="enlace enlace-flecha">{s.label} <span aria-hidden="true">→</span></a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion-lima sobre-lima">
+    <div class="contenedor" style="text-align:center;">
+      <h2 class="titulo-1">¿Tu equipo responde WhatsApp <span class="caja">a mano</span>?</h2>
+      <p class="cuerpo-grande" style="margin-top:16px; max-width:480px; margin-inline:auto;">En un diagnóstico sin costo revisamos qué conversaciones conviene conectar primero.</p>
+      <a href="/contacto" class="btn-secundario enlace-flecha" style="margin-top:24px; display:inline-flex; background:var(--tinta-900); color:var(--lima-500); border:0;">Diagnóstico sin costo <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</Layout>

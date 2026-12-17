@@ -1,6 +1,6 @@
 ---
 title: "ERP a medida: cuándo un ERP genérico deja de alcanzar y qué hacer entonces"
-description: "Lee en el blog de OrquestiaLab: ERP a medida: cuándo un ERP genérico deja de alcanzar y qué hacer entonces"
+description: "Lee en el blog de OrquestIAlab: ERP a medida: cuándo un ERP genérico deja de alcanzar y qué hacer entonces"
 pubDate: 2026-11-10
 image: "/images/blog-erp-interfaz-tableta.webp"
 imageAlt: "Tableta y teléfono con una interfaz ERP oscura para compras, inventario, ventas y aprobaciones"
@@ -105,6 +105,6 @@ Un buen diseño no busca que cada pantalla sea distinta. Busca que los procesos 
 
 No tienes que tomar la decisión entre aceptar todas las limitaciones de un ERP genérico o construir un reemplazo completo. Primero puedes revisar qué procesos debe cubrir el sistema, qué partes del producto actual ya sirven y dónde está la brecha que más afecta al negocio.
 
-Después, elige la intervención proporcional: configurar, extender, integrar o desarrollar un módulo. Para hacerlo con orden, puedes conocer el enfoque de [soluciones de OrquestiaLab](https://orquestialab.com/soluciones) y el [proceso de análisis, diseño e implementación](https://orquestialab.com/proceso).
+Después, elige la intervención proporcional: configurar, extender, integrar o desarrollar un módulo. Para hacerlo con orden, puedes conocer el enfoque de [soluciones de OrquestIAlab](https://orquestialab.com/software-a-medida) y el [proceso de análisis, diseño e implementación](https://orquestialab.com/proceso).
 
 Si quieres evaluar qué camino tiene sentido para tu operación, [conversemos sobre tu ERP y tus procesos](https://orquestialab.com/contacto). El primer paso es entender qué necesita funcionar mejor.
